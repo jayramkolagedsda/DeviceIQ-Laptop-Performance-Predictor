@@ -90,3 +90,8 @@ Then open `http://localhost:8501`.
 ## Tech stack
 
 Python · Streamlit · Pandas · NumPy · scikit-learn · XGBoost · Joblib · Altair · Matplotlib · Seaborn
+
+## Author
+Jayram Kolage
+
+
